@@ -1,8 +1,8 @@
 # Recommendations
 
 ## Links
-* [Career Recommendations](career-recommendations)
-* [Design Recommendations](design-recommendations)
+* [Career Recommendations](career-resources)
+* [Design Recommendations](design-resources)
 * [Design Tools](design-tools)
 * [Favorite Research Papers](favorite-research-papers)
 * [Reading List](reading-list)

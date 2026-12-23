@@ -3,17 +3,17 @@ Featured and selected speaking engagements. For the most current list, see [davi
 
 ## 2025
 - May – [NYCxDESIGN: The future of software design](https://nycxdesign.org)
-- May – [Config 2025: Maturing your teams & your leadership](https://www.youtube.com)
+- May – [Config 2025: Maturing your teams & your leadership](https://www.youtube.com/watch?v=xkriqGkodQA)
 
 ## 2024
-- September – [Hatch Conference: Design and (Blank)](https://www.youtube.com)
+- September – [Hatch Conference: Design and (Blank)](https://www.youtube.com/watch?v=4lWYcr53kyI)
 
 ## 2022
 - November – Front Utah – [Leading and operating your design org](https://www.frontutah.com/workshops/instructor/davidhoang)
 - October – Disco Conf by Maze – Prototyping towards outcomes
 
 ## 2021
-- April – [Figma Config: The Universal Challenges of Every Scaling Design Team](https://www.youtube.com)
+- April – [Figma Config: The Universal Challenges of Every Scaling Design Team](https://www.youtube.com/watch?v=piGC-iFwmrk)
 - March – Design Career Network – From Designer to Manager
 - January – Product Hive – Lessons Learned in Prototyping
 
